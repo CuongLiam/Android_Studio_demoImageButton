@@ -1,6 +1,8 @@
 package vn.edu.ptit.doannhatcuong.demo_image_button;
 
 import android.os.Bundle;
+import android.view.View;
+import android.widget.ImageView;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -9,6 +11,8 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
+
+    ImageView imageView;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -20,5 +24,20 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+
+        findId();
+
     }
+    void findId(){
+        this.imageView = findViewById(R.id.imageView);
+    }
+
+    public void showFacebook(View view){
+        imageView.setImageResource(R.drawable.facebook);
+    }
+
+    public void showTwitter(View view){
+        imageView.setImageResource(R.drawable.twitter);
+    }
+
 }
